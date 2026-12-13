@@ -54,6 +54,11 @@
   @media (prefers-reduced-motion:reduce) {
     .dress-rain { display:none; }
   }
+  .credit { position:absolute; bottom:18px; left:0; right:0; text-align:center; z-index:2; font-size:12px; letter-spacing:.06em; }
+  .credit a { color:var(--plum); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px; }
+  .credit a:hover,.credit a:focus-visible { color:var(--gold-deep); }
+  body { position:relative; padding-bottom:54px; }
+  @media (max-width:700px) { body { height:auto; min-height:100vh; } }
 </style>
 </head>
 <body>
@@ -112,5 +117,6 @@
     <svg class="gown" style="color:#7d4f63"><use href="#gown"/></svg>
   </div>
 </main>
+<footer class="credit"><a href="https://dustylyn.com/">Made By Dusty Lyn</a></footer>
 </body>
 </html>
