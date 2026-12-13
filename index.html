@@ -54,10 +54,11 @@
   @media (prefers-reduced-motion:reduce) {
     .dress-rain { display:none; }
   }
-  .credit { position:absolute; bottom:18px; left:0; right:0; text-align:center; z-index:2; font-size:12px; letter-spacing:.06em; }
+  .credit { position:absolute; bottom:18px; left:0; right:0; text-align:center; z-index:2; font-size:clamp(18px,2.2vw,24px); font-weight:600; line-height:1.4; letter-spacing:.03em; padding:0 16px; }
+  .credit .inquiry { margin-top:8px; font-size:clamp(14px,1.5vw,17px); font-weight:500; letter-spacing:0; }
   .credit a { color:var(--plum); text-decoration:none; border-bottom:1px solid var(--gold); padding-bottom:2px; }
   .credit a:hover,.credit a:focus-visible { color:var(--gold-deep); }
-  body { position:relative; padding-bottom:54px; }
+  body { position:relative; padding-bottom:106px; }
   @media (max-width:700px) { body { height:auto; min-height:100vh; } }
 </style>
 </head>
@@ -117,6 +118,6 @@
     <svg class="gown" style="color:#7d4f63"><use href="#gown"/></svg>
   </div>
 </main>
-<footer class="credit"><a href="https://dustylyn.com/">Made By Dusty Lyn</a></footer>
+<footer class="credit"><a href="https://dustylyn.com/">Made By Dusty Lyn</a><p class="inquiry">If you’d like to buy a website, <a href="https://dustylyn.com/contact/">call or text Dusty</a>.</p></footer>
 </body>
 </html>
