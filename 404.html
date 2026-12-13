@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnolias Formal Wear — Temporarily Closed</title>
+<meta name="description" content="The Magnolias Formal Wear website is temporarily closed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#d4ad56; --gold-deep:#b38a35; --blush:#f4e1e5; --cream:#fffdfb; --plum:#392a33; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background: radial-gradient(ellipse at center, var(--cream) 0%, var(--blush) 75%, #ead0d6 100%);
+    color:var(--plum); font-family:"Montserrat", Arial, sans-serif; padding:24px; overflow-x:hidden;
+  }
+  .stage { display:flex; align-items:flex-end; justify-content:center; gap:clamp(4px,1.5vw,22px); width:100%; max-width:1200px; }
+  .gowns { display:flex; align-items:flex-end; gap:clamp(2px,1vw,14px); }
+  .gown { width:clamp(70px,11vw,170px); height:auto; filter:drop-shadow(0 6px 10px rgba(57,42,51,.18)); }
+  .gown.tall { width:clamp(84px,13.5vw,210px); }
+  .banner {
+    flex:0 1 620px; text-align:center; background:var(--cream);
+    border:2px solid var(--gold); outline:1px solid var(--gold); outline-offset:6px;
+    padding:clamp(28px,5vw,56px) clamp(18px,4vw,48px); margin-bottom:clamp(20px,6vw,70px);
+    box-shadow:0 18px 40px rgba(57,42,51,.15);
+  }
+  .store { font-family:"Cormorant Garamond", Georgia, serif; font-weight:700; text-transform:uppercase; letter-spacing:.12em; font-size:clamp(24px,3.4vw,38px); color:var(--plum); }
+  .expired { display:inline-block; font-weight:600; font-size:clamp(12px,1.4vw,15px); letter-spacing:.28em; text-transform:uppercase; color:var(--cream); background:var(--plum); padding:8px 18px; margin-bottom:18px; }
+  .brand { font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:clamp(18px,2.6vw,26px); color:var(--gold-deep); letter-spacing:.04em; }
+  .rule { width:90px; height:1px; background:var(--gold); margin:16px auto; position:relative; }
+  .rule::after { content:"✦"; position:absolute; left:50%; top:50%; transform:translate(-50%,-55%); background:var(--cream); color:var(--gold); padding:0 8px; font-size:12px; }
+  h1 { font-family:"Cormorant Garamond", Georgia, serif; font-weight:700; text-transform:uppercase; line-height:1.05; letter-spacing:.06em; font-size:clamp(30px,4.6vw,56px); }
+  h1 span { display:block; color:var(--gold-deep); font-size:.62em; letter-spacing:.14em; margin:.25em 0; }
+  @media (max-width:700px) {
+    .stage { flex-wrap:wrap; align-items:flex-end; }
+    .banner { flex:1 1 100%; order:-1; margin-bottom:28px; }
+    .gown { width:22vw; } .gown.tall { width:26vw; }
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="gown" viewBox="0 0 170 240">
+      <path d="M85 2 a6 6 0 1 1 -6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+      <path d="M85 14 L60 30 L110 30 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" opacity=".55"/>
+      <path d="M72 30 L74 46 M98 30 L96 46" stroke="currentColor" stroke-width="2"/>
+      <path d="M73 46 Q79 54 85 48 Q91 54 97 46 L95 84 Q85 89 75 84 Z" fill="currentColor"/>
+      <path d="M75 84 Q85 89 95 84 C120 96 146 130 156 170 C164 200 168 214 168 226 Q150 238 128 230 Q106 240 85 232 Q64 240 42 230 Q20 238 2 226 C2 214 6 200 14 170 C24 130 50 96 75 84 Z" fill="currentColor"/>
+      <path d="M75 84 Q85 89 95 84 L95 90 Q85 95 75 90 Z" fill="#d4ad56"/>
+      <path d="M80 94 C62 140 44 180 42 228 M90 94 C108 140 126 180 128 228 M85 96 L85 230 M77 92 C46 130 20 176 14 222 M93 92 C124 130 150 176 156 222" stroke="#fffdfb" stroke-width="1.4" fill="none" opacity=".3"/>
+    </symbol>
+  </defs>
+</svg>
+<main class="stage">
+  <div class="gowns left" aria-hidden="true">
+    <svg class="gown" style="color:#c98d9b"><use href="#gown"/></svg>
+    <svg class="gown tall" style="color:#392a33"><use href="#gown"/></svg>
+  </div>
+  <section class="banner">
+    <p class="expired">Preview Expired</p>
+    <p class="brand">Magnolias Formal Wear</p>
+    <div class="rule"></div>
+    <h1>Closed<span>until</span>Dues Are Paid</h1>
+    <div class="rule"></div>
+    <p class="store">Online Store</p>
+  </section>
+  <div class="gowns right" aria-hidden="true">
+    <svg class="gown tall" style="color:#b38a35"><use href="#gown"/></svg>
+    <svg class="gown" style="color:#7d4f63"><use href="#gown"/></svg>
+  </div>
+</main>
+</body>
+</html>
